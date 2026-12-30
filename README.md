@@ -4,9 +4,9 @@ A small Android game concept built around the Always-On Display (AOD). The idea 
 
 ## Project status
 
-**Status:** Project placeholder — implementation not yet documented.
+**Status:** Concept only - no implementation or installable build yet.
 
-This repository is intended to hold experiments for a lightweight, low-distraction game that can work within the constraints of an always-on display. Battery use, limited screen updates, and simple interaction are the main design considerations.
+This repository holds design notes for a lightweight, low-distraction game that could work within the constraints of an always-on display. Battery use, limited screen updates, and simple interaction are the main design considerations.
 
 ## Planned work
 
